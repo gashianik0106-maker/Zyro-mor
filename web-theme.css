@@ -658,3 +658,7 @@ a.text-link,.admin-tabs a,.tab-link,.primary-link.on,.workspace-menu-item.on{col
 .badge.prem,.new-tag,.status-pill{background:#351116!important;border-color:#8f202d!important;color:#ff8791!important}
 ::selection{background:#e32636!important;color:#fff!important}
 :focus-visible{outline-color:#ff5968!important}
+
+/* ZYRO MOR custom brand image */
+.brand-mark{overflow:hidden;background:#080808!important;border:1px solid #e32636!important;border-radius:10px!important;transform:none!important;padding:0!important}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
