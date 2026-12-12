@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Your first protected script starts here. A silent quick-start walkthrough.
+
+00:00:06.000 --> 00:00:12.000
+Sign in with Discord, choose a bot, and invite the same bot to your server.
+
+00:00:12.000 --> 00:00:18.000
+In the dashboard, name your script and paste or upload your Lua source. Choose Obf Kingmor or No Obfuscate, then select Publish script.
+
+00:00:18.000 --> 00:00:24.000
+In Discord, run /setuppanel. Use /whitelist or /genkey to manage access. Buyers use Get Script in your panel.
